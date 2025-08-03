@@ -1,0 +1,27 @@
+.elementor-nav-menu .menu-item a {
+    padding: 10px 20px;
+   	color: #fff; 
+    text-decoration: none;
+    border-radius: 24px;
+}
+
+.elementor-nav-menu .menu-item a:hover {
+    background-color: #183EFF;
+    color: #fff; 
+}
+.elementor-nav-menu .current-menu-item a {
+    color: #fff !important; 
+}
+.elementor-nav-menu .current-menu-item a,
+.elementor-nav-menu .menu-item a:focus,
+.elementor-nav-menu .menu-item a:active {
+    background-color: #183EFF;
+    color: #fff;
+}
+
+.elementor-nav-menu .menu-item:first-child a {
+    border-radius: 24px;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+}
